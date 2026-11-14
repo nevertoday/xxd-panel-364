@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 364｜Dot-Matrix Beam: keeps the photograph and rebuilds its most recognisable subject, outline, structure and pose as a few large forms of mixed-size dots on a cool pale field covered by a fine dark dot grid — densest at the core, fading to a faint cool mist — set beside a thin fluorescent warm vertical beam that runs top to bottom and opens into slender crosses at a few grid crossings. No contour lines; a scene keeps one object; the beam is the only warm colour. Small regular sans-serif exhibition labels in near-black sit only below: corner numbers, a short bold title, one vertical line, a bracketed date with an arrow, and a place. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-364 or asks for a dot-matrix subject, fluorescent beam, fine dot grid or exhibition-label poster from a photo.",
+  "short_description": "圆点光柱：把照片主体收成大小不一的圆点，用一道细荧光光柱钉在点阵上",
+  "zh-CN": {
+    "name": "圆点光柱",
+    "tagline": "把照片主体收成大小不一的圆点，用一道细荧光光柱钉在点阵上。",
+    "look": "上半留着原照片：主体的身份、结构、姿态、质感和自然光影都在，只做轻微调色，头上留空，不往这里加字，招牌和印刷字也只留在这张照片里。下半把主体收成几块认得出的大形，用大小不一的圆点堆在铺满细小深色圆点的冷浅底上，核心处圆点最大最密、几乎连成深色，越往外越小越稀，最外一圈只剩淡淡的冷色雾晕，不画轮廓线。一根细的荧光暖色竖光柱从顶到底穿过，中心发白、两侧化开，在网格几个交点上散出细长十字光芒，把偏在一侧的主体钉在坐标上；颜色只从照片里最热烈和最安静的一对里调出，光柱是唯一的暖色。字只在下半，用画面里已有的近黑、规整的小号无衬线字排成展签：两角各一个数字，中间一行粗体短标题，一侧竖排一行小字，中部一行带括号和箭头的日期，底部一行地点，标题不念画里东西的名字。",
+    "traits": [
+      "大小不一的圆点主体",
+      "铺满的细小圆点网格",
+      "荧光暖色细竖光柱",
+      "冷浅底与冷色雾晕",
+      "展签式小号无衬线字"
+    ],
+    "good": [
+      "轮廓和姿态清楚的单个主体：一个人、一只猫、一辆自行车、一栋房子",
+      "构图差、背景乱或主体偏小的照片，环境会被删掉，收成几块大形",
+      "能用一件东西代表的场景：桥上的一个人、路边的一棵树"
+    ],
+    "poor": [
+      "要画出整条街、整片风景或一群人的需求，场景只留一件东西",
+      "想保留全部细节、画成实心剪影或清晰照片的需求",
+      "想要圆点一样大、光柱画粗，或再加第三种颜色的需求"
+    ]
+  },
+  "en": {
+    "name": "Dot-Matrix Beam",
+    "tagline": "Rebuilds the subject of your photo as mixed-size dots on a fine grid, pinned by one thin fluorescent beam.",
+    "look": "The upper half keeps the photograph: identity, structure, pose, texture and natural light stay, with only a light colour grade and room above the head, and signs, logos and printed words remain only in that photograph, with no new text added there. The lower half reduces the subject to a few recognisable large forms built from dots of mixed size on a cool pale field covered edge to edge by a fine dark dot grid, largest and densest at the core until they nearly merge into a dark mass, smaller and sparser outward, the outer ring only a faint cool mist, and no contour line. A thin fluorescent warm vertical beam runs from top to bottom, white at the centre and dissolving at the sides, opening into slender crosses at a few grid crossings and pinning the subject, set to one side, onto the grid; the colours are mixed from the photo's most intense and quietest pair, and the beam is the only warm. The only lettering is small, regular sans-serif in the near-black already on the page, set like an exhibition label: a number in each top corner, one bold short title that does not name the things in the picture, a vertical line of small type on one side, a date in brackets with an arrow, and a place line at the bottom.",
+    "traits": [
+      "Mixed-size dot subject",
+      "Fine dark dot grid",
+      "Thin fluorescent warm beam",
+      "Cool pale field and cool mist",
+      "Small sans-serif exhibition label"
+    ],
+    "good": [
+      "A single subject with a clear outline and pose: a person, a cat, a bicycle, a building",
+      "Photos with a weak crop, a messy background or a small subject, which lose the setting and become a few large forms",
+      "A scene that one thing can stand for: a person on a bridge, a tree by a road"
+    ],
+    "poor": [
+      "Requests for a whole street, a full landscape or a crowd, since a scene keeps only one object",
+      "Requests to keep every detail, or to draw a solid silhouette or a clear photograph",
+      "Requests for dots of one size, a thick beam, or a third colour"
+    ]
+  },
+  "ja": {
+    "name": "円点の光柱",
+    "tagline": "写真の主体を大きさの違う円点にまとめ、細い蛍光の光の柱で点の格子に固定します。",
+    "look": "上半分は元の写真のまま、主体の身元、構造、姿勢、質感と自然な光を残し、色だけをわずかに整え、頭の上に余白を置き、新しい文字は足さず、看板や印刷された文字もこの写真だけに残します。下半分では主体を見分けのつく数個の大きな形にまとめ、大きさの違う円点で、冷たい淡い地いっぱいに敷いた細かい暗い点の格子の上に積み、中心ほど点が最大で最も密になってほとんど暗い塊になり、外へ行くほど小さく疎らになり、いちばん外側は淡い冷色のにじみだけで、輪郭線は描きません。蛍光の暖かい色の細い縦の光の柱が上から下まで貫き、中心は白く両側へ解け、格子のいくつかの交点で細長い十字の光を散らし、片側に寄った主体を座標に止め、色は写真でいちばん熱い色といちばん静かな色の対だけから調え、光の柱が唯一の暖色です。文字は下半分だけ、画面にある近黒の小さく均整のとれたサンセリフで展示ラベルのように置き、上の両角に数字、中央に太い短い題、片側に縦の小さな一行、中ほどに括弧と矢印の日付、下に場所の一行を入れ、題は絵の中の物の名前を呼びません。",
+    "traits": [
+      "大きさの違う円点の主体",
+      "一面の細かい点の格子",
+      "蛍光の細い縦の光柱",
+      "冷たい淡い地と冷色のにじみ",
+      "展示ラベルの小さなサンセリフ"
+    ],
+    "good": [
+      "輪郭と姿勢がはっきりした単体：人、猫、自転車、建物",
+      "構図が弱い、背景が散らかっている、主体が小さい写真（環境を外し、数個の大きな形にまとめます）",
+      "一つのもので足りる場面：橋の上の人、道ばたの木"
+    ],
+    "poor": [
+      "通り全体、風景全体、群衆を描きたい場合（場面は一つのものだけ残します）",
+      "細部を全部残したい、べた塗りのシルエットや鮮明な写真にしたい場合",
+      "円点を同じ大きさにしたい、光の柱を太くしたい、三色目を足したい場合"
+    ]
+  },
+  "ko": {
+    "name": "원점 광기둥",
+    "tagline": "사진 속 주체를 크기가 다른 원점으로 모아 가느다란 형광 광기둥으로 점 격자 위에 고정합니다.",
+    "look": "위쪽은 원래 사진으로, 주체의 정체, 구조, 자세, 질감과 자연광은 남고 색만 살짝 다듬으며, 머리 위에 여백을 두고 새 글자는 넣지 않고, 간판과 인쇄된 글자도 이 사진에만 남깁니다. 아래쪽은 주체를 알아볼 수 있는 몇 개의 큰 형태로 줄여 크기가 다른 원점으로 차고 얕은 바닥 가득 깔린 잘고 어두운 점 격자 위에 쌓으며, 중심의 점은 가장 크고 가장 촘촘해 거의 어두운 덩어리가 되고, 밖으로 갈수록 작고 성글어지며, 맨 바깥은 옅은 차가운 안개뿐이고 윤곽선은 그리지 않습니다. 형광의 따뜻한 가느다란 세로 광기둥이 위에서 아래까지 지나고, 중심은 하얗고 양옆으로 풀리며, 격자의 몇 교차점에서 가느다란 십자 빛을 내고 한쪽으로 치우친 주체를 좌표에 고정하며, 색은 사진에서 가장 뜨거운 색과 가장 고요한 색 한 쌍에서만 맞추고 광기둥이 유일한 따뜻한 색입니다. 글자는 아래쪽에만, 화면에 이미 있는 검정에 가까운 색의 작고 반듯한 산세리프로 전시 라벨처럼 놓여, 위 두 모서리에 숫자, 가운데 굵은 짧은 제목, 한쪽에 세로로 작은 한 줄, 중간의 괄호와 화살표가 있는 날짜, 아래 장소 한 줄이 들어가고, 제목은 그림 속 사물의 이름을 부르지 않습니다.",
+    "traits": [
+      "크기가 다른 원점 주체",
+      "가득 깐 잘고 어두운 점 격자",
+      "형광의 가느다란 세로 광기둥",
+      "차고 얕은 바닥과 차가운 안개",
+      "전시 라벨의 작은 산세리프"
+    ],
+    "good": [
+      "윤곽과 자세가 분명한 하나의 주체: 사람, 고양이, 자전거, 건물",
+      "구도가 약하거나 배경이 어수선하거나 주체가 작은 사진(환경을 빼고 몇 개의 큰 형태로 줄입니다)",
+      "한 가지로 충분한 장면: 다리 위의 사람, 길가의 나무"
+    ],
+    "poor": [
+      "거리 전체, 풍경 전체, 여러 사람을 그리고 싶은 경우(장면은 한 가지만 남깁니다)",
+      "세부까지 다 남기거나, 속이 찬 실루엣이나 선명한 사진으로 그리고 싶은 경우",
+      "점을 한 크기로 맞추거나, 광기둥을 굵게 하거나, 세 번째 색을 더하고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "عمود النقاط",
+    "tagline": "يحوّل العنصر في صورتك إلى نقاط متفاوتة الحجم على شبكة دقيقة، ويثبّتها بعمود ضوء فلوري رفيع.",
+    "look": "يبقى النصف العلوي الصورة الأصلية: هوية العنصر وبنيته ووضعه وملمسه وضوؤه الطبيعي، مع تعديل لوني خفيف وفراغ فوق الرأس، ومن دون كلمات جديدة، وتبقى اللافتات والكتابة المطبوعة في تلك الصورة وحدها. يختزل النصف السفلي العنصر إلى بضع كتل كبيرة تُبنى من نقاط متفاوتة الحجم على أرضية باردة فاتحة تغطيها شبكة من نقاط داكنة دقيقة، أكبر وأكثف في القلب حتى تكاد تتصل في كتلة داكنة، ثم أصغر وأقل كثافة نحو الحافة، وتنتهي بهالة ضبابية باردة خفيفة، بلا خط محيط. يخترق الحقل عمود رأسي رفيع من ضوء فلوري دافئ من أعلاه إلى أسفله، أبيض في الوسط ومتلاشٍ على الجانبين، ويفتح صلباناً نحيلة عند بعض تقاطعات الشبكة، ويثبّت العنصر المائل إلى جانب واحد على الإحداثيات؛ وتُستخلص الألوان من أشد لون في الصورة وأهدأ لون فيها فقط، والعمود هو الدفء الوحيد. النص في النصف السفلي وحده، بخط صغير منتظم غير مذيل بلون قريب من الأسود موجود في الصورة، على هيئة بطاقة معرض: رقم في كل زاوية علوية، وعنوان عريض قصير لا يسمّي ما في الصورة، وسطر صغير عمودي في أحد الجانبين، وتاريخ بين قوسين مع سهم، وسطر مكان في الأسفل.",
+    "traits": [
+      "عنصر من نقاط متفاوتة الحجم",
+      "شبكة نقاط داكنة دقيقة",
+      "عمود ضوء فلوري دافئ رفيع",
+      "أرضية باردة فاتحة وهالة ضبابية",
+      "بطاقة معرض بخط صغير غير مذيل"
+    ],
+    "good": [
+      "عنصر واحد واضح المحيط والوضع: شخص، قطة، دراجة، مبنى",
+      "صور ضعيفة التأطير أو بخلفية فوضوية أو بعنصر صغير، يُحذف محيطها وتُجمع في بضع كتل كبيرة",
+      "مشهد يكفي عنه شيء واحد: شخص على جسر، شجرة بجانب طريق"
+    ],
+    "poor": [
+      "طلب شارع كامل أو منظر طبيعي كامل أو حشد، إذ لا يُبقى من المشهد إلا شيء واحد",
+      "طلب الإبقاء على كل التفاصيل، أو رسم صورة ظلية مصمتة أو صورة واضحة",
+      "طلب نقاط بحجم واحد، أو عمود عريض، أو لون ثالث"
+    ]
+  }
+}

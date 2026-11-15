@@ -76,44 +76,45 @@ npx skills add https://github.com/nevertoday/xxd-panel-364 --skill xxd-panel-364
   </tr>
   <tr>
     <td width="50%"><img src="./assets/examples/sample-03.png" alt="XXD Panel 364 · 03 · 行走骆驼"><br><sub>03 · 行走骆驼</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-04.png" alt="XXD Panel 364 · 04 · 卧着绵羊"><br><sub>04 · 卧着绵羊</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-04.png" alt="XXD Panel 364 · 04 · 孤树"><br><sub>04 · 孤树</sub></td>
   </tr>
 </table>
 
 <details>
-<summary>再看 15 张</summary>
+<summary>再看 16 张</summary>
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-05.png" alt="XXD Panel 364 · 05 · 沙地海龟"><br><sub>05 · 沙地海龟</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-06.png" alt="XXD Panel 364 · 06 · 侧走赤狐"><br><sub>06 · 侧走赤狐</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-05.png" alt="XXD Panel 364 · 05 · 卧着绵羊"><br><sub>05 · 卧着绵羊</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-06.png" alt="XXD Panel 364 · 06 · 沙地海龟"><br><sub>06 · 沙地海龟</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-07.png" alt="XXD Panel 364 · 07 · 熟睡花猫"><br><sub>07 · 熟睡花猫</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-08.png" alt="XXD Panel 364 · 08 · 侧面单车"><br><sub>08 · 侧面单车</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-07.png" alt="XXD Panel 364 · 07 · 侧走赤狐"><br><sub>07 · 侧走赤狐</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-08.png" alt="XXD Panel 364 · 08 · 熟睡花猫"><br><sub>08 · 熟睡花猫</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 364 · 09 · 山野帐篷"><br><sub>09 · 山野帐篷</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 364 · 10 · 侧放茶壶"><br><sub>10 · 侧放茶壶</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 364 · 09 · 侧面单车"><br><sub>09 · 侧面单车</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 364 · 10 · 山野帐篷"><br><sub>10 · 山野帐篷</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-11.png" alt="XXD Panel 364 · 11 · 古旧钥匙"><br><sub>11 · 古旧钥匙</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 364 · 12 · 草帽静物"><br><sub>12 · 草帽静物</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-11.png" alt="XXD Panel 364 · 11 · 侧放茶壶"><br><sub>11 · 侧放茶壶</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 364 · 12 · 古旧钥匙"><br><sub>12 · 古旧钥匙</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-13.png" alt="XXD Panel 364 · 13 · 黄油可颂"><br><sub>13 · 黄油可颂</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-14.png" alt="XXD Panel 364 · 14 · 整条鲜鱼"><br><sub>14 · 整条鲜鱼</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-13.png" alt="XXD Panel 364 · 13 · 草帽静物"><br><sub>13 · 草帽静物</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-14.png" alt="XXD Panel 364 · 14 · 黄油可颂"><br><sub>14 · 黄油可颂</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-15.png" alt="XXD Panel 364 · 15 · 南瓜灯"><br><sub>15 · 南瓜灯</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-16.png" alt="XXD Panel 364 · 16 · 一朵睡莲"><br><sub>16 · 一朵睡莲</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-15.png" alt="XXD Panel 364 · 15 · 整条鲜鱼"><br><sub>15 · 整条鲜鱼</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-16.png" alt="XXD Panel 364 · 16 · 南瓜灯"><br><sub>16 · 南瓜灯</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-17.png" alt="XXD Panel 364 · 17 · 苔上蘑菇"><br><sub>17 · 苔上蘑菇</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-18.png" alt="XXD Panel 364 · 18 · 独轮推车"><br><sub>18 · 独轮推车</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-17.png" alt="XXD Panel 364 · 17 · 一朵睡莲"><br><sub>17 · 一朵睡莲</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-18.png" alt="XXD Panel 364 · 18 · 苔上蘑菇"><br><sub>18 · 苔上蘑菇</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-19.png" alt="XXD Panel 364 · 19 · 湖面天鹅"><br><sub>19 · 湖面天鹅</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-19.png" alt="XXD Panel 364 · 19 · 独轮推车"><br><sub>19 · 独轮推车</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-20.png" alt="XXD Panel 364 · 20 · 湖面天鹅"><br><sub>20 · 湖面天鹅</sub></td>
   </tr>
 </table>
 
@@ -123,12 +124,12 @@ npx skills add https://github.com/nevertoday/xxd-panel-364 --skill xxd-panel-364
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-20.png" alt="XXD Panel 364 · 20 · 冲浪的人"><br><sub>20 · 冲浪的人</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-21.png" alt="XXD Panel 364 · 21 · 树式瑜伽"><br><sub>21 · 树式瑜伽</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-21.png" alt="XXD Panel 364 · 21 · 冲浪的人"><br><sub>21 · 冲浪的人</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-22.png" alt="XXD Panel 364 · 22 · 树式瑜伽"><br><sub>22 · 树式瑜伽</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-22.png" alt="XXD Panel 364 · 22 · 田中站立"><br><sub>22 · 田中站立</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-23.png" alt="XXD Panel 364 · 23 · 立姿舞者"><br><sub>23 · 立姿舞者</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-23.png" alt="XXD Panel 364 · 23 · 田中站立"><br><sub>23 · 田中站立</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-24.png" alt="XXD Panel 364 · 24 · 立姿舞者"><br><sub>24 · 立姿舞者</sub></td>
   </tr>
 </table>
 
@@ -137,36 +138,36 @@ npx skills add https://github.com/nevertoday/xxd-panel-364 --skill xxd-panel-364
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-24.png" alt="XXD Panel 364 · 24 · 全身长颈鹿"><br><sub>24 · 全身长颈鹿</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-25.png" alt="XXD Panel 364 · 25 · 独自企鹅"><br><sub>25 · 独自企鹅</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-25.png" alt="XXD Panel 364 · 25 · 全身长颈鹿"><br><sub>25 · 全身长颈鹿</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-26.png" alt="XXD Panel 364 · 26 · 独自企鹅"><br><sub>26 · 独自企鹅</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-26.png" alt="XXD Panel 364 · 26 · 单脚火烈鸟"><br><sub>26 · 单脚火烈鸟</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-27.png" alt="XXD Panel 364 · 27 · 直立猫鼬"><br><sub>27 · 直立猫鼬</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-27.png" alt="XXD Panel 364 · 27 · 单脚火烈鸟"><br><sub>27 · 单脚火烈鸟</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-28.png" alt="XXD Panel 364 · 28 · 直立猫鼬"><br><sub>28 · 直立猫鼬</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-28.png" alt="XXD Panel 364 · 28 · 直立狐獴"><br><sub>28 · 直立狐獴</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-29.png" alt="XXD Panel 364 · 29 · 白色灯塔"><br><sub>29 · 白色灯塔</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-29.png" alt="XXD Panel 364 · 29 · 直立狐獴"><br><sub>29 · 直立狐獴</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-30.png" alt="XXD Panel 364 · 30 · 白色灯塔"><br><sub>30 · 白色灯塔</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-30.png" alt="XXD Panel 364 · 30 · 柱形仙人掌"><br><sub>30 · 柱形仙人掌</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-31.png" alt="XXD Panel 364 · 31 · 一枝马蹄莲"><br><sub>31 · 一枝马蹄莲</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-31.png" alt="XXD Panel 364 · 31 · 柱形仙人掌"><br><sub>31 · 柱形仙人掌</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-32.png" alt="XXD Panel 364 · 32 · 一枝马蹄莲"><br><sub>32 · 一枝马蹄莲</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-32.png" alt="XXD Panel 364 · 32 · 芦荟叶丛"><br><sub>32 · 芦荟叶丛</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-33.png" alt="XXD Panel 364 · 33 · 素玻璃瓶"><br><sub>33 · 素玻璃瓶</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-33.png" alt="XXD Panel 364 · 33 · 芦荟叶丛"><br><sub>33 · 芦荟叶丛</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-34.png" alt="XXD Panel 364 · 34 · 素玻璃瓶"><br><sub>34 · 素玻璃瓶</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-34.png" alt="XXD Panel 364 · 34 · 黑色雨靴"><br><sub>34 · 黑色雨靴</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-35.png" alt="XXD Panel 364 · 35 · 暗室小灯"><br><sub>35 · 暗室小灯</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-35.png" alt="XXD Panel 364 · 35 · 黑色雨靴"><br><sub>35 · 黑色雨靴</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-36.png" alt="XXD Panel 364 · 36 · 暗室小灯"><br><sub>36 · 暗室小灯</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-36.png" alt="XXD Panel 364 · 36 · 立着萨克斯"><br><sub>36 · 立着萨克斯</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-37.png" alt="XXD Panel 364 · 37 · 立着扫帚"><br><sub>37 · 立着扫帚</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-37.png" alt="XXD Panel 364 · 37 · 立着萨克斯"><br><sub>37 · 立着萨克斯</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-38.png" alt="XXD Panel 364 · 38 · 立着扫帚"><br><sub>38 · 立着扫帚</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-38.png" alt="XXD Panel 364 · 38 · 整颗菠萝"><br><sub>38 · 整颗菠萝</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-39.png" alt="XXD Panel 364 · 39 · 悬挂香蕉"><br><sub>39 · 悬挂香蕉</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-39.png" alt="XXD Panel 364 · 39 · 整颗菠萝"><br><sub>39 · 整颗菠萝</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-40.png" alt="XXD Panel 364 · 40 · 悬挂香蕉"><br><sub>40 · 悬挂香蕉</sub></td>
   </tr>
 </table>
 

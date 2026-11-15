@@ -76,44 +76,45 @@ Each image below is a finished result this Skill made from one photo. The top–
   </tr>
   <tr>
     <td width="50%"><img src="./assets/examples/sample-03.png" alt="XXD Panel 364 · 03 · Walking camel"><br><sub>03 · Walking camel</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-04.png" alt="XXD Panel 364 · 04 · Lying sheep"><br><sub>04 · Lying sheep</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-04.png" alt="XXD Panel 364 · 04 · A lone tree"><br><sub>04 · A lone tree</sub></td>
   </tr>
 </table>
 
 <details>
-<summary>Show 15 more</summary>
+<summary>Show 16 more</summary>
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-05.png" alt="XXD Panel 364 · 05 · Sea turtle on sand"><br><sub>05 · Sea turtle on sand</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-06.png" alt="XXD Panel 364 · 06 · Red fox in profile"><br><sub>06 · Red fox in profile</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-05.png" alt="XXD Panel 364 · 05 · Lying sheep"><br><sub>05 · Lying sheep</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-06.png" alt="XXD Panel 364 · 06 · Sea turtle on sand"><br><sub>06 · Sea turtle on sand</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-07.png" alt="XXD Panel 364 · 07 · Sleeping tabby cat"><br><sub>07 · Sleeping tabby cat</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-08.png" alt="XXD Panel 364 · 08 · Bicycle in profile"><br><sub>08 · Bicycle in profile</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-07.png" alt="XXD Panel 364 · 07 · Red fox in profile"><br><sub>07 · Red fox in profile</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-08.png" alt="XXD Panel 364 · 08 · Sleeping tabby cat"><br><sub>08 · Sleeping tabby cat</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 364 · 09 · Tent on a hillside"><br><sub>09 · Tent on a hillside</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 364 · 10 · Teapot in profile"><br><sub>10 · Teapot in profile</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 364 · 09 · Bicycle in profile"><br><sub>09 · Bicycle in profile</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 364 · 10 · Tent on a hillside"><br><sub>10 · Tent on a hillside</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-11.png" alt="XXD Panel 364 · 11 · Old keys"><br><sub>11 · Old keys</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 364 · 12 · Straw hat still life"><br><sub>12 · Straw hat still life</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-11.png" alt="XXD Panel 364 · 11 · Teapot in profile"><br><sub>11 · Teapot in profile</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 364 · 12 · Old keys"><br><sub>12 · Old keys</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-13.png" alt="XXD Panel 364 · 13 · Butter croissant"><br><sub>13 · Butter croissant</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-14.png" alt="XXD Panel 364 · 14 · Whole fresh fish"><br><sub>14 · Whole fresh fish</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-13.png" alt="XXD Panel 364 · 13 · Straw hat still life"><br><sub>13 · Straw hat still life</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-14.png" alt="XXD Panel 364 · 14 · Butter croissant"><br><sub>14 · Butter croissant</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-15.png" alt="XXD Panel 364 · 15 · Jack-o'-lantern"><br><sub>15 · Jack-o'-lantern</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-16.png" alt="XXD Panel 364 · 16 · One water lily"><br><sub>16 · One water lily</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-15.png" alt="XXD Panel 364 · 15 · Whole fresh fish"><br><sub>15 · Whole fresh fish</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-16.png" alt="XXD Panel 364 · 16 · Jack-o'-lantern"><br><sub>16 · Jack-o'-lantern</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-17.png" alt="XXD Panel 364 · 17 · Mushroom on moss"><br><sub>17 · Mushroom on moss</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-18.png" alt="XXD Panel 364 · 18 · Wheelbarrow"><br><sub>18 · Wheelbarrow</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-17.png" alt="XXD Panel 364 · 17 · One water lily"><br><sub>17 · One water lily</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-18.png" alt="XXD Panel 364 · 18 · Mushroom on moss"><br><sub>18 · Mushroom on moss</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-19.png" alt="XXD Panel 364 · 19 · Swan on a lake"><br><sub>19 · Swan on a lake</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-19.png" alt="XXD Panel 364 · 19 · Wheelbarrow"><br><sub>19 · Wheelbarrow</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-20.png" alt="XXD Panel 364 · 20 · Swan on a lake"><br><sub>20 · Swan on a lake</sub></td>
   </tr>
 </table>
 
@@ -123,12 +124,12 @@ Each image below is a finished result this Skill made from one photo. The top–
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-20.png" alt="XXD Panel 364 · 20 · Surfer"><br><sub>20 · Surfer</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-21.png" alt="XXD Panel 364 · 21 · Yoga tree pose"><br><sub>21 · Yoga tree pose</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-21.png" alt="XXD Panel 364 · 21 · Surfer"><br><sub>21 · Surfer</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-22.png" alt="XXD Panel 364 · 22 · Yoga tree pose"><br><sub>22 · Yoga tree pose</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-22.png" alt="XXD Panel 364 · 22 · Standing in a field"><br><sub>22 · Standing in a field</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-23.png" alt="XXD Panel 364 · 23 · Standing dancer"><br><sub>23 · Standing dancer</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-23.png" alt="XXD Panel 364 · 23 · Standing in a field"><br><sub>23 · Standing in a field</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-24.png" alt="XXD Panel 364 · 24 · Standing dancer"><br><sub>24 · Standing dancer</sub></td>
   </tr>
 </table>
 
@@ -137,36 +138,36 @@ Each image below is a finished result this Skill made from one photo. The top–
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-24.png" alt="XXD Panel 364 · 24 · Full-body giraffe"><br><sub>24 · Full-body giraffe</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-25.png" alt="XXD Panel 364 · 25 · Lone penguin"><br><sub>25 · Lone penguin</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-25.png" alt="XXD Panel 364 · 25 · Full-body giraffe"><br><sub>25 · Full-body giraffe</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-26.png" alt="XXD Panel 364 · 26 · Lone penguin"><br><sub>26 · Lone penguin</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-26.png" alt="XXD Panel 364 · 26 · One-legged flamingo"><br><sub>26 · One-legged flamingo</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-27.png" alt="XXD Panel 364 · 27 · Upright meerkat"><br><sub>27 · Upright meerkat</sub></td>
-  </tr>
-  <tr>
+    <td width="50%"><img src="./assets/examples/sample-27.png" alt="XXD Panel 364 · 27 · One-legged flamingo"><br><sub>27 · One-legged flamingo</sub></td>
     <td width="50%"><img src="./assets/examples/sample-28.png" alt="XXD Panel 364 · 28 · Upright meerkat"><br><sub>28 · Upright meerkat</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-29.png" alt="XXD Panel 364 · 29 · White lighthouse"><br><sub>29 · White lighthouse</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-30.png" alt="XXD Panel 364 · 30 · Columnar cactus"><br><sub>30 · Columnar cactus</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-31.png" alt="XXD Panel 364 · 31 · One calla lily"><br><sub>31 · One calla lily</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-29.png" alt="XXD Panel 364 · 29 · Upright meerkat"><br><sub>29 · Upright meerkat</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-30.png" alt="XXD Panel 364 · 30 · White lighthouse"><br><sub>30 · White lighthouse</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-32.png" alt="XXD Panel 364 · 32 · Aloe leaves"><br><sub>32 · Aloe leaves</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-33.png" alt="XXD Panel 364 · 33 · Plain glass bottle"><br><sub>33 · Plain glass bottle</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-31.png" alt="XXD Panel 364 · 31 · Columnar cactus"><br><sub>31 · Columnar cactus</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-32.png" alt="XXD Panel 364 · 32 · One calla lily"><br><sub>32 · One calla lily</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-34.png" alt="XXD Panel 364 · 34 · Black rain boots"><br><sub>34 · Black rain boots</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-35.png" alt="XXD Panel 364 · 35 · Small lamp in a dark room"><br><sub>35 · Small lamp in a dark room</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-33.png" alt="XXD Panel 364 · 33 · Aloe leaves"><br><sub>33 · Aloe leaves</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-34.png" alt="XXD Panel 364 · 34 · Plain glass bottle"><br><sub>34 · Plain glass bottle</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-36.png" alt="XXD Panel 364 · 36 · Upright saxophone"><br><sub>36 · Upright saxophone</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-37.png" alt="XXD Panel 364 · 37 · Upright broom"><br><sub>37 · Upright broom</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-35.png" alt="XXD Panel 364 · 35 · Black rain boots"><br><sub>35 · Black rain boots</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-36.png" alt="XXD Panel 364 · 36 · Small lamp in a dark room"><br><sub>36 · Small lamp in a dark room</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-38.png" alt="XXD Panel 364 · 38 · Whole pineapple"><br><sub>38 · Whole pineapple</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-39.png" alt="XXD Panel 364 · 39 · Hanging bananas"><br><sub>39 · Hanging bananas</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-37.png" alt="XXD Panel 364 · 37 · Upright saxophone"><br><sub>37 · Upright saxophone</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-38.png" alt="XXD Panel 364 · 38 · Upright broom"><br><sub>38 · Upright broom</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-39.png" alt="XXD Panel 364 · 39 · Whole pineapple"><br><sub>39 · Whole pineapple</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-40.png" alt="XXD Panel 364 · 40 · Hanging bananas"><br><sub>40 · Hanging bananas</sub></td>
   </tr>
 </table>
 

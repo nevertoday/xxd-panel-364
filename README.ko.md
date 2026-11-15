@@ -76,44 +76,45 @@ npx skills add https://github.com/nevertoday/xxd-panel-364 --skill xxd-panel-364
   </tr>
   <tr>
     <td width="50%"><img src="./assets/examples/sample-03.png" alt="XXD Panel 364 · 03 · 걷는 낙타"><br><sub>03 · 걷는 낙타</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-04.png" alt="XXD Panel 364 · 04 · 누워 있는 양"><br><sub>04 · 누워 있는 양</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-04.png" alt="XXD Panel 364 · 04 · 외로운 나무"><br><sub>04 · 외로운 나무</sub></td>
   </tr>
 </table>
 
 <details>
-<summary>15장 더 보기</summary>
+<summary>16장 더 보기</summary>
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-05.png" alt="XXD Panel 364 · 05 · 모래 위 바다거북"><br><sub>05 · 모래 위 바다거북</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-06.png" alt="XXD Panel 364 · 06 · 옆으로 걷는 붉은여우"><br><sub>06 · 옆으로 걷는 붉은여우</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-05.png" alt="XXD Panel 364 · 05 · 누워 있는 양"><br><sub>05 · 누워 있는 양</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-06.png" alt="XXD Panel 364 · 06 · 모래 위 바다거북"><br><sub>06 · 모래 위 바다거북</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-07.png" alt="XXD Panel 364 · 07 · 잠든 얼룩고양이"><br><sub>07 · 잠든 얼룩고양이</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-08.png" alt="XXD Panel 364 · 08 · 옆모습 자전거"><br><sub>08 · 옆모습 자전거</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-07.png" alt="XXD Panel 364 · 07 · 옆으로 걷는 붉은여우"><br><sub>07 · 옆으로 걷는 붉은여우</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-08.png" alt="XXD Panel 364 · 08 · 잠든 얼룩고양이"><br><sub>08 · 잠든 얼룩고양이</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 364 · 09 · 산자락 텐트"><br><sub>09 · 산자락 텐트</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 364 · 10 · 옆모습 주전자"><br><sub>10 · 옆모습 주전자</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 364 · 09 · 옆모습 자전거"><br><sub>09 · 옆모습 자전거</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 364 · 10 · 산자락 텐트"><br><sub>10 · 산자락 텐트</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-11.png" alt="XXD Panel 364 · 11 · 오래된 열쇠"><br><sub>11 · 오래된 열쇠</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 364 · 12 · 밀짚모자 정물"><br><sub>12 · 밀짚모자 정물</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-11.png" alt="XXD Panel 364 · 11 · 옆모습 주전자"><br><sub>11 · 옆모습 주전자</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 364 · 12 · 오래된 열쇠"><br><sub>12 · 오래된 열쇠</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-13.png" alt="XXD Panel 364 · 13 · 버터 크루아상"><br><sub>13 · 버터 크루아상</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-14.png" alt="XXD Panel 364 · 14 · 통째 생선"><br><sub>14 · 통째 생선</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-13.png" alt="XXD Panel 364 · 13 · 밀짚모자 정물"><br><sub>13 · 밀짚모자 정물</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-14.png" alt="XXD Panel 364 · 14 · 버터 크루아상"><br><sub>14 · 버터 크루아상</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-15.png" alt="XXD Panel 364 · 15 · 호박등"><br><sub>15 · 호박등</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-16.png" alt="XXD Panel 364 · 16 · 수련 한 송이"><br><sub>16 · 수련 한 송이</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-15.png" alt="XXD Panel 364 · 15 · 통째 생선"><br><sub>15 · 통째 생선</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-16.png" alt="XXD Panel 364 · 16 · 호박등"><br><sub>16 · 호박등</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-17.png" alt="XXD Panel 364 · 17 · 이끼 위 버섯"><br><sub>17 · 이끼 위 버섯</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-18.png" alt="XXD Panel 364 · 18 · 외바퀴 수레"><br><sub>18 · 외바퀴 수레</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-17.png" alt="XXD Panel 364 · 17 · 수련 한 송이"><br><sub>17 · 수련 한 송이</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-18.png" alt="XXD Panel 364 · 18 · 이끼 위 버섯"><br><sub>18 · 이끼 위 버섯</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-19.png" alt="XXD Panel 364 · 19 · 호수 위 백조"><br><sub>19 · 호수 위 백조</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-19.png" alt="XXD Panel 364 · 19 · 외바퀴 수레"><br><sub>19 · 외바퀴 수레</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-20.png" alt="XXD Panel 364 · 20 · 호수 위 백조"><br><sub>20 · 호수 위 백조</sub></td>
   </tr>
 </table>
 
@@ -123,12 +124,12 @@ npx skills add https://github.com/nevertoday/xxd-panel-364 --skill xxd-panel-364
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-20.png" alt="XXD Panel 364 · 20 · 서핑하는 사람"><br><sub>20 · 서핑하는 사람</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-21.png" alt="XXD Panel 364 · 21 · 나무 자세 요가"><br><sub>21 · 나무 자세 요가</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-21.png" alt="XXD Panel 364 · 21 · 서핑하는 사람"><br><sub>21 · 서핑하는 사람</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-22.png" alt="XXD Panel 364 · 22 · 나무 자세 요가"><br><sub>22 · 나무 자세 요가</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-22.png" alt="XXD Panel 364 · 22 · 밭에 선 사람"><br><sub>22 · 밭에 선 사람</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-23.png" alt="XXD Panel 364 · 23 · 선 무용수"><br><sub>23 · 선 무용수</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-23.png" alt="XXD Panel 364 · 23 · 밭에 선 사람"><br><sub>23 · 밭에 선 사람</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-24.png" alt="XXD Panel 364 · 24 · 선 무용수"><br><sub>24 · 선 무용수</sub></td>
   </tr>
 </table>
 
@@ -137,36 +138,36 @@ npx skills add https://github.com/nevertoday/xxd-panel-364 --skill xxd-panel-364
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-24.png" alt="XXD Panel 364 · 24 · 전신 기린"><br><sub>24 · 전신 기린</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-25.png" alt="XXD Panel 364 · 25 · 홀로 있는 펭귄"><br><sub>25 · 홀로 있는 펭귄</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-25.png" alt="XXD Panel 364 · 25 · 전신 기린"><br><sub>25 · 전신 기린</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-26.png" alt="XXD Panel 364 · 26 · 홀로 있는 펭귄"><br><sub>26 · 홀로 있는 펭귄</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-26.png" alt="XXD Panel 364 · 26 · 한 발 홍학"><br><sub>26 · 한 발 홍학</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-27.png" alt="XXD Panel 364 · 27 · 똑바로 선 미어캣"><br><sub>27 · 똑바로 선 미어캣</sub></td>
-  </tr>
-  <tr>
+    <td width="50%"><img src="./assets/examples/sample-27.png" alt="XXD Panel 364 · 27 · 한 발 홍학"><br><sub>27 · 한 발 홍학</sub></td>
     <td width="50%"><img src="./assets/examples/sample-28.png" alt="XXD Panel 364 · 28 · 똑바로 선 미어캣"><br><sub>28 · 똑바로 선 미어캣</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-29.png" alt="XXD Panel 364 · 29 · 하얀 등대"><br><sub>29 · 하얀 등대</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-30.png" alt="XXD Panel 364 · 30 · 기둥 선인장"><br><sub>30 · 기둥 선인장</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-31.png" alt="XXD Panel 364 · 31 · 카라 한 송이"><br><sub>31 · 카라 한 송이</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-29.png" alt="XXD Panel 364 · 29 · 똑바로 선 미어캣"><br><sub>29 · 똑바로 선 미어캣</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-30.png" alt="XXD Panel 364 · 30 · 하얀 등대"><br><sub>30 · 하얀 등대</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-32.png" alt="XXD Panel 364 · 32 · 알로에 잎"><br><sub>32 · 알로에 잎</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-33.png" alt="XXD Panel 364 · 33 · 민무늬 유리병"><br><sub>33 · 민무늬 유리병</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-31.png" alt="XXD Panel 364 · 31 · 기둥 선인장"><br><sub>31 · 기둥 선인장</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-32.png" alt="XXD Panel 364 · 32 · 카라 한 송이"><br><sub>32 · 카라 한 송이</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-34.png" alt="XXD Panel 364 · 34 · 검은 장화"><br><sub>34 · 검은 장화</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-35.png" alt="XXD Panel 364 · 35 · 어두운 방의 작은 등"><br><sub>35 · 어두운 방의 작은 등</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-33.png" alt="XXD Panel 364 · 33 · 알로에 잎"><br><sub>33 · 알로에 잎</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-34.png" alt="XXD Panel 364 · 34 · 민무늬 유리병"><br><sub>34 · 민무늬 유리병</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-36.png" alt="XXD Panel 364 · 36 · 세워 둔 색소폰"><br><sub>36 · 세워 둔 색소폰</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-37.png" alt="XXD Panel 364 · 37 · 세워 둔 빗자루"><br><sub>37 · 세워 둔 빗자루</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-35.png" alt="XXD Panel 364 · 35 · 검은 장화"><br><sub>35 · 검은 장화</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-36.png" alt="XXD Panel 364 · 36 · 어두운 방의 작은 등"><br><sub>36 · 어두운 방의 작은 등</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-38.png" alt="XXD Panel 364 · 38 · 통파인애플"><br><sub>38 · 통파인애플</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-39.png" alt="XXD Panel 364 · 39 · 매달린 바나나"><br><sub>39 · 매달린 바나나</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-37.png" alt="XXD Panel 364 · 37 · 세워 둔 색소폰"><br><sub>37 · 세워 둔 색소폰</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-38.png" alt="XXD Panel 364 · 38 · 세워 둔 빗자루"><br><sub>38 · 세워 둔 빗자루</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-39.png" alt="XXD Panel 364 · 39 · 통파인애플"><br><sub>39 · 통파인애플</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-40.png" alt="XXD Panel 364 · 40 · 매달린 바나나"><br><sub>40 · 매달린 바나나</sub></td>
   </tr>
 </table>
 

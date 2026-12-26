@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 364｜Dot-Matrix Beam: keeps the photograph and rebuilds its most recognisable subject, outline, structure and pose as a few large forms of mixed-size dots on a cool pale field covered by a fine dark dot grid — densest at the core, fading to a faint cool mist — set beside a thin fluorescent warm vertical beam that runs top to bottom and opens into slender crosses at a few grid crossings. No contour lines; a scene keeps one object; the beam is the only warm colour. Small regular sans-serif exhibition labels in near-black sit only below: corner numbers, a short bold title, one vertical line, a bracketed date with an arrow, and a place. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-364 or asks for a dot-matrix subject, fluorescent beam, fine dot grid or exhibition-label poster from a photo.",
-  "short_description": "圆点光柱：把照片主体收成大小不一的圆点，用一道细荧光光柱钉在点阵上",
+  "short_description": "竖贯暖光柱·半调圆点阵·学院展海报：把照片主体收成大小不一的圆点，用一道细荧光光柱钉在点阵上",
   "zh-CN": {
-    "name": "圆点光柱",
+    "name": "竖贯暖光柱·半调圆点阵·学院展海报",
+    "old_name": "圆点光柱",
+    "open": "冰凉平整的冷灰网格上，大小黑圆点聚出原照里的身影。一道暖色荧光细柱从顶到底穿过去，在交点炸出十字芒。",
+    "points": [
+      {
+        "title": "沙堆当起了后半截龟壳",
+        "text": "沙滩海龟那张，原照右端沙堆埋住了半个龟背。下半用黑圆点堆出，沙堆外缘收成圆弧，和前面稀疏的背壳、密点龟头连成一片，原本埋龟的沙子干脆当起了后半截壳，把海龟拼成完整一只。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "顺着光柱接回原照阳光",
+        "text": "树洞卧羊那张，下半全是冷灰和黑点，眼睛先被羊身交点炸出的暖十字芒勾住，再顺着竖光柱往上看，正好接上原照羊背那块阳光，上下两半像被同一束光穿通了。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "下半张的配色锁死两路，绝不加第三色：浅冷灰的底配近黑圆点，当安静底子；只放一道贯穿上下的荧光暖光柱，在交点炸出十字芒，一眼就把视线接住。",
+    "trick_prompt": "冷浅灰底铺满极细圆点网格，主体用大小渐变的近黑圆点堆出，边缘化进冷雾；一道荧光暖色细竖光柱贯穿画面，交点炸出十字光芒，不加第三色。",
+    "when": "草地上的独树、湖面上的独木舟，或是趴在沙滩上的海龟，都适合丢进来做。",
     "tagline": "把照片主体收成大小不一的圆点，用一道细荧光光柱钉在点阵上。",
     "look": "上半留着原照片：主体的身份、结构、姿态、质感和自然光影都在，只做轻微调色，头上留空，不往这里加字，招牌和印刷字也只留在这张照片里。下半把主体收成几块认得出的大形，用大小不一的圆点堆在铺满细小深色圆点的冷浅底上，核心处圆点最大最密、几乎连成深色，越往外越小越稀，最外一圈只剩淡淡的冷色雾晕，不画轮廓线。一根细的荧光暖色竖光柱从顶到底穿过，中心发白、两侧化开，在网格几个交点上散出细长十字光芒，把偏在一侧的主体钉在坐标上；颜色只从照片里最热烈和最安静的一对里调出，光柱是唯一的暖色。字只在下半，用画面里已有的近黑、规整的小号无衬线字排成展签：两角各一个数字，中间一行粗体短标题，一侧竖排一行小字，中部一行带括号和箭头的日期，底部一行地点，标题不念画里东西的名字。",
     "traits": [
